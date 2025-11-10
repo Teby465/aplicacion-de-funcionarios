@@ -1,0 +1,10 @@
+{
+    "CodeGPT.apiKey": "Anthropic",
+    "[java]": {
+        "editor.defaultFormatter": "redhat.java",
+        "editor.formatOnSave": true
+    },
+    "java.project.sourcePaths": ["."],
+    "java.project.outputPath": "bin",
+    "java.configuration.updateBuildConfiguration": "automatic"
+}
